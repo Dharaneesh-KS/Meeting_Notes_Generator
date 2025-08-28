@@ -1,0 +1,8 @@
+flask>=2.2.0
+werkzeug>=2.2.0
+assemblyai
+groq
+markdown
+WeasyPrint
+python-dotenv
+requests
